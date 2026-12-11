@@ -1,1 +1,9 @@
-IyBWb2ljZSBBcHAKCkVsZXZlbkxhYnMtc3R5bGUgdm9pY2UgY2xvbmUgYW5kIHRleHQtdG8tc3BlZWNoIEFuZHJvaWQgYXBwIChDYXBhY2l0b3IpLgoKVGhlIEVsZXZlbkxhYnMgQVBJIGtleSBpcyBlbnRlcmVkIGluIHRoZSBhcHAgYW5kIHN0b3JlZCBvbiB0aGUgZGV2aWNlIG9ubHkuIEl0IHN0YXlzIHNhdmVkIHVudGlsIHJlbW92ZWQgaW4gU2V0dGluZ3MuCgojIyBEb3dubG9hZCB0aGUgQVBLCgpHaXRIdWIgQWN0aW9ucyBidWlsZHMgYSBkZWJ1ZyBBUEsgb24gZXZlcnkgcHVzaCB0byBtYWluIGFuZCBjb21taXRzIGl0IHRvIHJlbGVhc2VzL1ZvaWNlQXBwLWRlYnVnLmFway4gRG93bmxvYWQgdGhhdCBmaWxlIG9uIHRoZSBwaG9uZSBhbmQgaW5zdGFsbCBpdCAoYWxsb3cgaW5zdGFsbCBmcm9tIGJyb3dzZXIgaWYgQW5kcm9pZCBhc2tzKS4K
+# Voice App
+
+ElevenLabs-style voice clone and text-to-speech Android app (Capacitor).
+
+The ElevenLabs API key is entered in the app and stored on the device only. It stays saved until removed in Settings.
+
+## Download the APK
+
+GitHub Actions builds a debug APK on every push to main and commits it to releases/VoiceApp-debug.apk. Download that file on the phone and install it (allow install from browser if Android asks).
