@@ -1,1 +1,5 @@
-ewogICJhcHBJZCI6ICJjb20uY2lhb2l0YWx5LnZvaWNlYXBwIiwKICAiYXBwTmFtZSI6ICJWb2ljZSBBcHAiLAogICJ3ZWJEaXIiOiAid3d3Igp9Cg==
+{
+  "appId": "com.ciaoitaly.voiceapp",
+  "appName": "Voice App",
+  "webDir": "www"
+}
